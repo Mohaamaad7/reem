@@ -26,9 +26,9 @@
         <footer class="bg-gray-900 text-gray-400 text-sm py-8 border-t border-gray-800 mt-auto">
             <div class="container mx-auto px-4 flex flex-col md:flex-row justify-between items-center gap-4">
                 <div class="flex gap-4">
-                    <a href="{{ route('expert.survey') }}" class="hover:text-green-500 transition-colors">استمارة لجنة التحكيم</a>
+                    <a href="{{ route('design-steps') }}" class="hover:text-green-500 transition-colors">خطوات التصميم</a>
                     <span>|</span>
-                    <a href="{{ route('designer.survey') }}" class="hover:text-green-500 transition-colors">استمارة المصممين</a>
+                    <a href="{{ route('contact') }}" class="hover:text-green-500 transition-colors">بيانات التواصل</a>
                 </div>
                 <div class="text-center md:text-left">
                     &copy; {{ date('Y') }} جامعة القصيم - تطبيق رونق.

@@ -35,6 +35,18 @@ class PageController extends Controller
         return view('pages.technique', compact('page'));
     }
 
+    public function designSteps()
+    {
+        $this->trackPageVisit('design-steps');
+        return view('pages.design-steps');
+    }
+
+    public function contact()
+    {
+        $this->trackPageVisit('contact');
+        return view('pages.contact');
+    }
+
     public function designTool()
     {
         $this->trackPageVisit('design-tool');

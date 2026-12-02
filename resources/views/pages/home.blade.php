@@ -107,22 +107,22 @@
                 </button>
                 @endif
 
-                <!-- 5. Expert Survey (Public) -->
-                <a href="{{ route('expert.survey') }}" class="morris-frame rounded-2xl p-6 lg:p-8 flex flex-col items-center text-center group hover:-translate-y-2 transition-all duration-300 shadow-morris hover:shadow-morris-hover border-t-4 border-t-morris-terracotta fade-in-up hover:bg-morris-terracotta/5 bg-white" style="animation-delay: 0.8s;">
+                <!-- 5. Design Steps (Public) -->
+                <a href="{{ route('design-steps') }}" class="morris-frame rounded-2xl p-6 lg:p-8 flex flex-col items-center text-center group hover:-translate-y-2 transition-all duration-300 shadow-morris hover:shadow-morris-hover border-t-4 border-t-morris-terracotta fade-in-up hover:bg-morris-terracotta/5 bg-white" style="animation-delay: 0.8s;">
                     <div class="w-16 h-16 rounded-full bg-morris-terracotta/15 text-morris-terracotta flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
-                        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-3 7h3m-3 4h3m-6-4h.01M9 16h.01"></path></svg>
+                        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 5a1 1 0 011-1h4a1 1 0 011 1v4a1 1 0 01-1 1H5a1 1 0 01-1-1V5zm10 0a1 1 0 011-1h4a1 1 0 011 1v4a1 1 0 01-1 1h-4a1 1 0 01-1-1V5zM4 15a1 1 0 011-1h4a1 1 0 011 1v4a1 1 0 01-1 1H5a1 1 0 01-1-1v-4zm10 0a1 1 0 011-1h4a1 1 0 011 1v4a1 1 0 01-1 1h-4a1 1 0 01-1-1v-4z"></path></svg>
                     </div>
-                    <h2 class="font-brand text-xl lg:text-2xl text-morris-terracotta mb-2">استبيان لجنة الحكم</h2>
-                    <p class="text-sm text-morris-text/80 line-clamp-2">نموذج تقييم التطبيق مخصص لأعضاء لجنة التحكيم والمتخصصين.</p>
+                    <h2 class="font-brand text-xl lg:text-2xl text-morris-terracotta mb-2">خطوات التصميم</h2>
+                    <p class="text-sm text-morris-text/80 line-clamp-2">استعرضي مراحل استلهام الوحدات الزخرفية في الجزء التطبيقي ونماذج تنفيذها.</p>
                 </a>
 
-                <!-- 6. Designer Survey (Public) -->
-                <a href="{{ route('designer.survey') }}" class="morris-frame rounded-2xl p-6 lg:p-8 flex flex-col items-center text-center group hover:-translate-y-2 transition-all duration-300 shadow-morris hover:shadow-morris-hover border-t-4 border-t-green-600 fade-in-up hover:bg-green-50 bg-white" style="animation-delay: 0.9s;">
+                <!-- 6. Contact Info (Public) -->
+                <a href="{{ route('contact') }}" class="morris-frame rounded-2xl p-6 lg:p-8 flex flex-col items-center text-center group hover:-translate-y-2 transition-all duration-300 shadow-morris hover:shadow-morris-hover border-t-4 border-t-green-600 fade-in-up hover:bg-green-50 bg-white" style="animation-delay: 0.9s;">
                     <div class="w-16 h-16 rounded-full bg-green-100 text-green-600 flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
-                        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"></path></svg>
+                        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
                     </div>
-                    <h2 class="font-brand text-xl lg:text-2xl text-green-600 mb-2">استبيان المصممين</h2>
-                    <p class="text-sm text-morris-text/80 line-clamp-2">نموذج تقييم التطبيق مخصص لمصممي الأقمشة في مصانع الملابس.</p>
+                    <h2 class="font-brand text-xl lg:text-2xl text-green-600 mb-2">بيانات التواصل</h2>
+                    <p class="text-sm text-morris-text/80 line-clamp-2">حول التطبيق وفريق التنفيذ ومعلومات التواصل بجامعة القصيم.</p>
                 </a>
 
             </div>

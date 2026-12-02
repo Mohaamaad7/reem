@@ -60,6 +60,8 @@ Route::get('/api/fabrics',  [PageController::class, 'apiFabrics'])->name('api.fa
 Route::get('/morris', [PageController::class, 'morris'])->name('morris');
 Route::get('/fabrics', [PageController::class, 'fabrics'])->name('fabrics');
 Route::get('/technique', [PageController::class, 'technique'])->name('technique');
+Route::get('/design-steps', [PageController::class, 'designSteps'])->name('design-steps');
+Route::get('/contact', [PageController::class, 'contact'])->name('contact');
 
 // مسارات التحكيم (عامة)
 use App\Http\Controllers\EvaluationController;
