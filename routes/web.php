@@ -62,6 +62,7 @@ Route::get('/fabrics', [PageController::class, 'fabrics'])->name('fabrics');
 Route::get('/technique', [PageController::class, 'technique'])->name('technique');
 Route::get('/design-steps', [PageController::class, 'designSteps'])->name('design-steps');
 Route::get('/contact', [PageController::class, 'contact'])->name('contact');
+Route::view('/privacy-policy', 'pages.privacy-policy')->name('privacy-policy');
 
 // مسارات التحكيم (عامة)
 use App\Http\Controllers\EvaluationController;

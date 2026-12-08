@@ -9,6 +9,12 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="csrf-token" content="{{ csrf_token() }}">
+    <meta name="theme-color" content="#8B6914">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <meta name="apple-mobile-web-app-title" content="رونق">
+    <link rel="manifest" href="{{ asset('manifest.json') }}">
+    <link rel="apple-touch-icon" href="{{ asset('images/icons/icon-192.png') }}">
     <title>@yield('title', $isArabic ? 'رونق - ريم السعوي' : 'Rawnaq - Reem Al-Suwaie')</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -94,6 +100,8 @@
                 <a href="{{ route('design-steps') }}" class="hover:text-morris-terracotta transition-colors">خطوات التصميم</a>
                 <span class="text-morris-text/30">|</span>
                 <a href="{{ route('contact') }}" class="hover:text-morris-terracotta transition-colors">بيانات التواصل</a>
+                <span class="text-morris-text/30">|</span>
+                <a href="{{ route('privacy-policy') }}" class="hover:text-morris-terracotta transition-colors">سياسة الخصوصية</a>
             </div>
             <p class="text-morris-text/60">
                 &copy; {{ date('Y') }} رونق - ريم السعوي. جميع الحقوق محفوظة.
@@ -105,5 +113,12 @@
     @include('components.premium-login-modal')
 
     @stack('scripts')
+    <script>
+        if ('serviceWorker' in navigator) {
+            window.addEventListener('load', () => {
+                navigator.serviceWorker.register('/sw.js').catch(() => {});
+            });
+        }
+    </script>
 </body>
 </html>
